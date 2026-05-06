@@ -1,0 +1,21 @@
+# Dependencies & build
+node_modules/
+dist/
+
+# Logs & env
+*.log
+npm-debug.log*
+.env
+.env.*.local
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Playwright / local tooling
+test-results/
+playwright-report/
